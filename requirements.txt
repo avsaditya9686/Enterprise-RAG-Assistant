@@ -1,0 +1,11 @@
+streamlit
+requests
+python-dotenv
+langchain-community<0.5
+langchain-classic
+langchain-text-splitters
+langchain-openai
+langchain-core
+faiss-cpu
+pypdf
+fpdf2
